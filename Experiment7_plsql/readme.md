@@ -192,4 +192,4 @@ END;
 ![image](https://github.com/user-attachments/assets/101333eb-64a2-4a7c-9a20-3708e49e2d7a)
 
 ## RESULT
-Thus, the PL/SQL programs using variables, conditionals, and loops were executed successfully.
+Therefore, the PL/SQL programs using variables, conditionals, and loops were executed successfully.
